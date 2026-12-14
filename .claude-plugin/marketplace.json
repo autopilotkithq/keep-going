@@ -1,0 +1,12 @@
+{
+  "name": "autopilotkit",
+  "owner": { "name": "Autopilot Kit" },
+  "description": "Claude Code hooks by Autopilot Kit. keep-going: fewer routine pauses, risky questions still reach you.",
+  "plugins": [
+    {
+      "name": "keep-going",
+      "source": "./",
+      "description": "Stop hook: sends everyday permission questions back once; the second stop always reaches you. Windows (PowerShell)."
+    }
+  ]
+}

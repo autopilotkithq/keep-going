@@ -1,0 +1,10 @@
+{
+  "name": "keep-going",
+  "version": "1.0.0",
+  "description": "Stop hook for Claude Code on Windows: sends everyday \"Shall I...?\" permission questions back once; risky questions and the second stop always reach you.",
+  "author": { "name": "Autopilot Kit" },
+  "license": "MIT",
+  "repository": "https://github.com/autopilotkithq/keep-going",
+  "homepage": "https://autopilotkithq.github.io/claude-code-hooks/",
+  "keywords": ["hooks", "stop-hook", "windows", "powershell", "autonomy"]
+}

@@ -40,7 +40,8 @@ Only Claude's final reply (what it wrote after your last message or its last too
 - It does not replace Claude Code's permission settings.
 
 ## The paid kit
-A kit with two more hooks blocks your deploy command until a separate checker subagent has read every file you ship, in its current content. It also includes settings with deny rules, CLAUDE.md templates (English and Japanese), and a 3-minute test: https://autopilotkithq.gumroad.com
+A kit with two more hooks blocks your deploy command until a separate checker subagent has read every file you ship, in its current content. It also includes settings with deny rules, CLAUDE.md templates (English and Japanese), and a 3-minute test (paid, on Gumroad): https://autopilotkithq.gumroad.com/l/mwlah
+Japanese edition: https://autopilotkithq.gumroad.com/l/yayzns
 
 ## License
 MIT

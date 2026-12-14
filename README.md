@@ -17,7 +17,15 @@ The work then waits until you come back.
 
 Only Claude's final reply (what it wrote after your last message or its last tool result) is looked at, so a question you already answered does not count.
 
-## Install (Windows, PowerShell 5.1)
+## Install as a plugin (Windows, PowerShell 5.1)
+In Claude Code, run:
+```
+/plugin marketplace add autopilotkithq/keep-going
+/plugin install keep-going@autopilotkit
+```
+Then restart the session. By default, `/plugin install` installs at user scope (all your projects). To remove it, run `/plugin uninstall keep-going@autopilotkit`.
+
+## Install by hand (Windows, PowerShell 5.1)
 1. Copy `keep-going.ps1` to `.claude/hooks/` in your project. Keep it saved as UTF-8 with BOM.
 2. Add this to `.claude/settings.json`, with your project's full path:
 ```json

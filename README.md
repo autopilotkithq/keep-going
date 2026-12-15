@@ -53,3 +53,8 @@ Japanese edition: https://autopilotkithq.gumroad.com/l/yayzns
 
 ## License
 MIT
+
+## More free tools by Autopilot Kit
+- [claude-code-windows-checks](https://github.com/autopilotkithq/claude-code-windows-checks): two read-only PowerShell checks for when hooks or settings seem ignored on Windows
+- [weekly-open-data](https://github.com/autopilotkithq/weekly-open-data): free weekly CSV samples of public tenders and research citations from official open data
+- [autopilotkithq.github.io](https://autopilotkithq.github.io/): printable puzzles, math worksheets and a tender search helper

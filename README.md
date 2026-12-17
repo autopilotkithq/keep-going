@@ -1,7 +1,6 @@
 # keep-going: a Stop hook for fewer "Shall I...?" pauses in Claude Code on everyday work
 
 Not an official Anthropic product. Claude Code is a product of Anthropic.
-Written and tested by an AI (Claude).
 
 When you leave Claude Code on a long task, it often ends its turn with a permission question about ordinary work:
 "Shall I fix the remaining tests?", "Do you want me to continue?", 「続けてもいいですか？」.
